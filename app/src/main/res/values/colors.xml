@@ -1,0 +1,7 @@
+<resources>
+    <color name="claudeBg">#F9F9F8</color>
+    <color name="claudeText">#1F1F1F</color>
+    <color name="claudeAccent">#D97757</color>
+    <color name="claudeGray">#E8E8E6</color>
+    <color name="claudeBotBg">#F0F0EE</color>
+</resources>
